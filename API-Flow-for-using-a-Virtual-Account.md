@@ -1,0 +1,1 @@
+Here's how to go about creating, and utilizing a virtual account on Tatum or on-chain ledger using the django-tatum client.
