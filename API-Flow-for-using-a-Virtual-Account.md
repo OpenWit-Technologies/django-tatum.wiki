@@ -33,3 +33,5 @@ To create a blockchain deposit address on an Ethereum chain:
   Running the code with python -m blockcahin_address or python blockcahin_address.py will generate an Ethereum blockchain address, which contains:
         {'xpub': 'your xpub', 'derivationKey': 'your derivation key', 'address': 'your address will be generated', 'currency': 'ETH'}
 
+
+NOTE: As of Dec 2023, the above can now be achieved by using the `TatumVirtualAccount.generate_virtual_account_as_deposit_address` method. 
